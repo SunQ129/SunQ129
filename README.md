@@ -61,7 +61,7 @@ I specialize in security architecture, with extensive hands-on experience across
 - 🎓 **National Central University** – M.S. in Information Management 2025-2027
 
 **🎖️ Certifications Summary**
-- **ISC2:** CISSP | CC
+- **ISC2:** CISSP | CCSP | CC
 - **Public Cloud:** AWS SAA | GCP PCA | Azure AZ-900
 - **Check Point:** CCSA, CCSE, CCME, CCTE, CCSM-E, CCES, CCCS
 - **Zscaler & Infoblox:** ZCSE, ZDTA | CDCA, CDAT, DSP, DDIP, B1TD
