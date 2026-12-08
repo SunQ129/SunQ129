@@ -10,7 +10,7 @@
 
 <br/>
 
-Hi there! 👋 I'm **Jeremy Sun (孫岳均)**, a Cybersecurity Solution Architect from Taiwan 🇹🇼.<br>
+Hi there! 👋 I'm **Jeremy**, a Cybersecurity Solution Architect from Taiwan 🇹🇼.<br>
 I specialize in security architecture, with extensive hands-on experience across CNAPP, Zero Trust, CI/CD security, and multi-layered network defense. <br>
 *“Secure by design. Built for resilience.”* ☁️🛡️
 
